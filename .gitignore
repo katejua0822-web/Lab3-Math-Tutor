@@ -1,41 +1,100 @@
-# Prerequisites
-*.d
+/*
+ Laboratorio 3: Math Tutor
+ Nombre: Kate Carmona Algarin
+ Numero de estudiante: 801-24-9855
+*/
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+#include <iostream>
+#include <cstdlib>
+using namespace std;
 
-# Precompiled Headers
-*.gch
-*.pch
+int main(){
+    // Esto es para generar los numeros aleatoris con el tiempo
+    srand(time(0));
 
-# Linker files
-*.ilk
+    //Aqui son necesarios dos variables solamente porque puedo reusarlas
 
-# Debugger Files
-*.pdb
+    int random_n1 = rand() % (200 - 10 + 1) + 10; //FORMULA: (maximo - minimo + 1) + minimo
+    int random_n2 = rand() % (200 - 10 + 1) + 10; //FORMULA: (maximo - minimo + 1) + minimo
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+    //Aqui va el problema de suma
+    //Formateo para que los numeros se vean bien alineados en la suma para el numero 1
+    if(random_n1 < 99)
+    {
+        cout << "  " << random_n1 << endl;
+    }
+    else
+    {
+        cout << "  " << random_n1 << endl;
+    }
 
-# Fortran module files
-*.mod
-*.smod
+    //Formateo para que los numeros se vean bien alineados en la suma para el numero 2
+    if(random_n2 < 99)
+    {
+        cout << "+ " << random_n2 << endl;
+    }
+    else
+    {
+        cout << "+ " << random_n2 << endl;
+    }
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
+    cout << "-------" << endl;
+    //
 
-# Executables
-*.exe
-*.out
-*.app
+    //Aqui se calcula el resultado de la parte de la suma
+    int result = random_n1 + random_n2;
+    int user_guess = 0;
+    cout << "  ";
+    cin >> user_guess;
 
-# debug information files
-*.dwo
+    if(user_guess == result){
+        cout << "Correcto!" << endl;
+    } 
+    else {
+        cout << "Incorrecto! La solucion correcta es: " << result << endl;
+    }
+    cout << endl; // Esto es para dejar un espacio entre los problemas
+
+    //Problema de multiplicacion
+    random_n1 = rand() % (200 - 10 + 1) + 10; //FORMULA: (maximo - minimo + 1) + minimo
+    random_n2 = rand() % (200 - 10 + 1) + 10; //FORMULA: (maximo - minimo + 1) + minimo
+
+    //Formateo para que los numeros se vean bien alineados en la multiplicacion para el numero 1
+    if(random_n1 < 99)
+    {
+        cout << "   " << random_n1 << endl;
+    }
+    else
+    {
+        cout << "  " << random_n1 << endl;
+    }
+
+    //formateo para que los numeros se vean bien alineados en la multiplicacion para el numero 2
+
+    if(random_n2 < 99)
+    {
+        cout << "X  " << random_n2 << endl;
+    }
+    else
+    {
+        cout << "X " << random_n2 << endl;
+    }
+
+    cout << "-------" << endl;
+
+    //Aqui se calcula el resultado de la parte de la multiplicacion
+
+    result = random_n1 * random_n2;
+    user_guess = 0;
+    cout << "  ";
+    cin >> user_guess;
+
+    //Comparando el resultado para ver si el usuario puso el numero bien
+    if(user_guess == result){
+        cout << "Correcto!" << endl;
+    } 
+    else {
+        cout << "Incorrecto! La solucion correcta es: " << result << endl;
+    }
+    
+}
